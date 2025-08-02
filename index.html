@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanStyle RD - Estilo Callejero con Actitud</title>
+    <meta name="description" content="Descubre las últimas tendencias en streetwear y ropa urbana. Colecciones exclusivas para quienes no siguen modas, las crean.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'urban-red': '#FF3E30',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .hero-bg {
+            background-image: linear-gradient(to right, rgba(0,0,0,0.8), rgba(0,0,0,0.5), transparent),
+                              url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .smooth-scroll { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-black text-white smooth-scroll">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-black/90 backdrop-blur-sm border-b border-gray-800">
+        <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+            <div class="text-2xl font-bold">
+                <span class="text-white">Urban</span>
+                <span class="text-urban-red">Style</span>
+                <span class="text-white ml-1">RD</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#inicio" class="hover:text-urban-red transition-colors">Inicio</a>
+                <a href="#colecciones" class="hover:text-urban-red transition-colors">Colecciones</a>
+                <a href="#nosotros" class="hover:text-urban-red transition-colors">Nosotros</a>
+                <a href="#contacto" class="hover:text-urban-red transition-colors">Contacto</a>
+            </div>
+            <button class="bg-urban-red hover:bg-urban-red/90 text-white px-6 py-2 rounded-md font-medium transition-colors">
+                Tienda
+            </button>
+            <!-- Mobile menu button -->
+            <button id="mobile-menu-btn" class="md:hidden text-white">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-black/95 border-t border-gray-800">
+            <div class="px-4 py-4 space-y-4">
+                <a href="#inicio" class="block hover:text-urban-red transition-colors">Inicio</a>
+                <a href="#colecciones" class="block hover:text-urban-red transition-colors">Colecciones</a>
+                <a href="#nosotros" class="block hover:text-urban-red transition-colors">Nosotros</a>
+                <a href="#contacto" class="block hover:text-urban-red transition-colors">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative min-h-screen flex items-center justify-center overflow-hidden hero-bg">
+        <div class="relative z-10 container mx-auto px-4 text-center md:text-left">
+            <div class="max-w-4xl">
+                <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
+                    <span class="block text-white">UrbanStyle RD</span>
+                    <span class="block text-urban-red mt-2">Estilo Callejero</span>
+                    <span class="block text-white">con Actitud</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-300 mb-8 max-w-2xl">
+                    Descubre las últimas tendencias en streetwear y ropa urbana. Colecciones exclusivas para quienes no siguen modas, las crean.
+                </p>
+                <button class="bg-urban-red hover:bg-urban-red/90 text-white px-8 py-4 text-lg font-semibold transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-urban-red/25 rounded-md">
+                    Explora Ahora
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-gray-900">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">
+                ¿Por qué elegir <span class="text-urban-red">UrbanStyle RD</span>?
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center group">
+                    <div class="bg-urban-red w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Envíos Rápidos</h3>
+                    <p class="text-gray-400">Recibe tu pedido en 24-48 horas en todo el país</p>
+                </div>
+                <div class="text-center group">
+                    <div class="bg-urban-red w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Pagos Seguros</h3>
+                    <p class="text-gray-400">Múltiples métodos de pago 100% seguros</p>
+                </div>
+                <div class="text-center group">
+                    <div class="bg-urban-red w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zM21 5a2 2 0 00-2-2h-4a2 2 0 00-2 2v12a4 4 0 004 4h4a2 2 0 002-2V5z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Diseños Exclusivos</h3>
+                    <p class="text-gray-400">Piezas únicas que no encontrarás en otro lugar</p>
+                </div>
+                <div class="text-center group">
+                    <div class="bg-urban-red w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Estilo Sostenible</h3>
+                    <p class="text-gray-400">Moda consciente con materiales de calidad</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Colecciones Destacadas -->
+    <section id="colecciones" class="py-20 bg-black">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">
+                Colecciones <span class="text-urban-red">Destacadas</span>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                         alt="Hoodies Collection" 
+                         class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end">
+                        <div class="p-6 w-full">
+                            <h3 class="text-xl font-bold mb-2">Hoodies</h3>
+                            <button class="bg-urban-red hover:bg-urban-red/90 w-full py-2 rounded-md font-medium transition-colors">
+                                Ver Colección
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                         alt="Camisetas Collection" 
+                         class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end">
+                        <div class="p-6 w-full">
+                            <h3 class="text-xl font-bold mb-2">Camisetas</h3>
+                            <button class="bg-urban-red hover:bg-urban-red/90 w-full py-2 rounded-md font-medium transition-colors">
+                                Ver Colección
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                         alt="Accesorios Collection" 
+                         class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end">
+                        <div class="p-6 w-full">
+                            <h3 class="text-xl font-bold mb-2">Accesorios</h3>
+                            <button class="bg-urban-red hover:bg-urban-red/90 w-full py-2 rounded-md font-medium transition-colors">
+                                Ver Colección
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1657801566558-23dcdee5a7b5?q=80&w=327&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                         alt="Edición Limitada Collection" 
+                         class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end">
+                        <div class="p-6 w-full">
+                            <h3 class="text-xl font-bold mb-2">Edición Limitada</h3>
+                            <button class="bg-urban-red hover:bg-urban-red/90 w-full py-2 rounded-md font-medium transition-colors">
+                                Ver Colección
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="nosotros" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                        Nuestra <span class="text-urban-red">Historia</span>
+                    </h2>
+                    <p class="text-lg text-gray-300 mb-6 leading-relaxed">
+                        UrbanStyle RD nace de la cultura callejera y la música urbana. Nos inspiramos en las calles para crear moda con identidad.
+                    </p>
+                    <p class="text-gray-400 mb-8 leading-relaxed">
+                        Desde nuestros inicios en República Dominicana, hemos trabajado incansablemente para ofrecer piezas que representen la autenticidad del streetwear, combinando diseño innovador con la calidad que nuestros clientes merecen.
+                    </p>
+                    <button class="bg-urban-red hover:bg-urban-red/90 px-6 py-3 rounded-md font-medium transition-colors">
+                        Conoce Más
+                    </button>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                         alt="UrbanStyle RD Store" 
+                         class="rounded-lg shadow-2xl w-full h-auto">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="py-20 bg-black">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">
+                Lo que dicen nuestros <span class="text-urban-red">clientes</span>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-900 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-urban-red rounded-full flex items-center justify-center text-white font-bold">
+                            M
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-semibold">María González</h4>
+                            <p class="text-gray-400 text-sm">Cliente frecuente</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">
+                        "La mejor calidad en streetwear de RD! Siempre encuentro piezas únicas que me hacen sentir auténtica."
+                    </p>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-urban-red rounded-full flex items-center justify-center text-white font-bold">
+                            C
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-semibold">Carlos Méndez</h4>
+                            <p class="text-gray-400 text-sm">Influencer</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">
+                        "UrbanStyle RD entiende perfectamente la cultura urbana. Sus diseños son frescos y originales."
+                    </p>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-urban-red rounded-full flex items-center justify-center text-white font-bold">
+                            A
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-semibold">Ana Rodríguez</h4>
+                            <p class="text-gray-400 text-sm">Artista</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">
+                        "Excelente servicio y productos de calidad. Definitivamente mi tienda favorita para streetwear."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-20 bg-urban-red">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Únete a la Tribu Urban</h2>
+            <p class="text-white/90 text-lg mb-8 max-w-2xl mx-auto">
+                Suscríbete para descuentos exclusivos, lanzamientos anticipados y contenido especial
+            </p>
+            <form class="max-w-md mx-auto flex gap-4" id="newsletter-form">
+                <input type="email" 
+                       placeholder="Tu email aquí" 
+                       class="bg-white text-black border-0 flex-1 px-4 py-3 rounded-md focus:outline-none focus:ring-2 focus:ring-white"
+                       required>
+                <button type="submit" 
+                        class="bg-black hover:bg-gray-800 text-white px-8 py-3 rounded-md font-medium transition-colors">
+                    Suscribirse
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto" class="bg-black border-t border-gray-800 py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-2xl font-bold mb-4">
+                        <span class="text-white">Urban</span>
+                        <span class="text-urban-red">Style</span>
+                        <span class="text-white ml-1">RD</span>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Estilo callejero con actitud. Moda urbana auténtica desde República Dominicana.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-urban-red transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.024-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-urban-red transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-urban-red transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-urban-red font-semibold mb-4">Navegación</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-urban-red transition-colors">Inicio</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-urban-red transition-colors">Colecciones</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-urban-red transition-colors">Nosotros</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-urban-red transition-colors">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-urban-red font-semibold mb-4">Ayuda</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-urban-red transition-colors">Guía de Tallas</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-urban-red transition-colors">Envíos</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-urban-red transition-colors">Devoluciones</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-urban-red transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-urban-red mb-4">Contacto</h3>
+                    <div class="space-y-2">
+                        <div class="flex items-center text-gray-400">
+                            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            <span class="text-sm">Santo Domingo, RD</span>
+                        </div>
+                        <div class="flex items-center text-gray-400">
+                            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                            <span class="text-sm">+1 (849) 881-0825</span>
+                        </div>
+                        <div class="flex items-center text-gray-400">
+                            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            <span class="text-sm">info@urbanstylerd.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-gray-400 text-sm">
+                    © 2024 UrbanStyle RD. Todos los derechos reservados. |
+                    <a href="#" class="hover:text-white transition-colors ml-1">Términos y Condiciones</a> |
+                    <a href="#" class="hover:text-white transition-colors ml-1">Política de Privacidad</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Newsletter form
+        const newsletterForm = document.getElementById('newsletter-form');
+        newsletterForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = e.target.querySelector('input[type="email"]').value;
+            alert(`¡Gracias por suscribirte con el email: ${email}!`);
+            e.target.reset();
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Add scroll effect to navigation
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('bg-black/95');
+            } else {
+                nav.classList.remove('bg-black/95');
+            }
+        });
+    </script>
+</body>
+</html>
